@@ -1,0 +1,42 @@
+<html>
+<title> Resume </title>
+<body bgcolor = "red" >
+<p><br> Name : Samyak Omprakash Pakhidde </br> </p>
+<p><br> Email : samyakp.cse25@sbjit.edu.in <p> </br>
+<p align = "Right">
+<img src = "C:\Users\Students\Pictures\WhatsApp Image 2026-03-09 at 12.25.48 PM.jpeg" width = "150" height = "180">
+</p>
+<hr>
+<table border = "6" cellspacing = "6" cellpadding = "6" >
+<tr>
+<th colspan="2">Academic Details </th>
+</tr>
+<tr>
+<th> 12th percentage </th>
+<td> 75% </td>
+</tr>
+<tr>
+<th> College sgpa </th>
+<td> 7.62 </td>
+<table border = "6" cellspacing = "6" cellpadding = "6" align = "center">
+<tr>
+<th colspan = "2" > Personal Details </th>
+</tr>
+<tr>
+<th> Name </th>
+<td> Samyak Omprakash Pakhidde </td>
+</tr>
+<tr>
+<th> College </th>
+<td> Sb.jain institute of technology </td>
+</tr>
+<tr>
+<th> Experience :  </th>
+<td> - </td>
+</tr>
+<tr>
+<th> Mobile number: </th>
+<td> 8237039971 </td>
+</tr>
+</body>
+</html> 
